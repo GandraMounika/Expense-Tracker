@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BudgetBuddy – Personal Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">BudgetBuddy</h2>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div class="balance-info">
+          <h3>Current Balance</h3>
+          <p class="balance">$5,200</p>
+        </div>
+        <div class="user-profile">
+          <img src="data:image/jpeg;base64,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" alt="User Profile" />
+          <span>Mounika</span>
+        </div>
+      </header>
+
+      <!-- Overview Cards -->
+      <section class="overview-cards">
+        <div class="card income">
+          <h4>Total Balance</h4>
+          <p>$7,800</p>
+        </div>
+        <div class="card expense">
+          <h4>Total Spent</h4>
+          <p>$2,600</p>
+        </div>
+        <div class="card saving">
+          <h4>Savings %</h4>
+          <p>67%</p>
+        </div>
+        <div class="card category">
+          <h4>Top Spending</h4>
+          <p>Food</p>
+        </div>
+      </section>
+
+      <!-- Transactions Table -->
+      <section class="transactions">
+        <h3>Recent Transactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Amount</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-07-29</td>
+              <td>Food</td>
+              <td class="expense">$50</td>
+              <td>Expense</td>
+            </tr>
+            <tr>
+              <td>2025-07-27</td>
+              <td>Salary</td>
+              <td class="income">$2,000</td>
+              <td>Income</td>
+            </tr>
+            <tr>
+              <td>2025-07-25</td>
+              <td>Transport</td>
+              <td class="expense">$30</td>
+              <td>Expense</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Spending Breakdown -->
+      <section class="breakdown">
+        <h3>Spending Breakdown</h3>
+        <div class="progress-group">
+          <span>Food</span>
+          <div class="progress-bar">
+            <div class="fill red" style="width: 60%;"></div>
+          </div>
+        </div>
+        <div class="progress-group">
+          <span>Transport</span>
+          <div class="progress-bar">
+            <div class="fill yellow" style="width: 30%;"></div>
+          </div>
+        </div>
+        <div class="progress-group">
+          <span>Bills</span>
+          <div class="progress-bar">
+            <div class="fill red" style="width: 45%;"></div>
+          </div>
+        </div>
+        <div class="progress-group">
+          <span>Savings</span>
+          <div class="progress-bar">
+            <div class="fill green" style="width: 75%;"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation for Mobile -->
+    <div class="bottom-nav">
+      <a href="#" class="active">
+        <i>🏠</i>
+        Dashboard
+      </a>
+      <a href="#">
+        <i>📂</i>
+        Categories
+      </a>
+      <a href="#">
+        <i>📊</i>
+        Reports
+      </a>
+      <a href="#">
+        <i>⚙️</i>
+        Settings
+      </a>
+    </div>
+  </div>
+</body>
+</html>
